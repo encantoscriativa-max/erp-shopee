@@ -1,0 +1,11 @@
+shopee-dashboard/
+├── src/
+│   ├── components/
+│   │   ├── Dashboard.js
+│   │   ├── TodayTasks.js
+│   │   ├── Orders.js
+│   │   └── PricingCalculator.js
+│   ├── App.js
+│   ├── index.js
+│   └── styles.css
+└── package.json
